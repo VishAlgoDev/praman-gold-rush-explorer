@@ -4,49 +4,759 @@
   "receipts": [
     {
       "intent": "MINING_INTELLIGENCE_GENERAL",
-      "query": "Verify historical geological survey records and gold yield for Mount Morgan Mine (GSQ Site 494270, Queensland, Australia).",
+      "query": "Mount Morgan Mine Queensland GSQ Site 494270 historical production.",
+      "requestBody": null,
       "httpStatus": 200,
       "ok": true,
-      "durationMs": 9098,
-      "recordedAt": "2026-12-03T13:07:31.455Z",
+      "durationMs": 42314,
+      "recordedAt": "2026-12-03T15:16:53.121Z",
       "receipt": {
         "result": {
-          "miner_id": "6274",
-          "miner_name": "Telegraph general model",
-          "endpoint": "/chat",
-          "result": "I do not have access to live or historical geological survey records from the Geological Survey of Queensland (GSQ) or specific gold yield data for the Mount Morgan Mine (GSQ Site 494270). This type of detailed historical data is typically held by government geological surveys and mining companies and is not publicly available through general knowledge bases.\n\nHowever, based on publicly available information, the Mount Morgan Mine in Queensland, Australia, was historically a very significant producer of gold and copper. It operated for over a century, from the late 19th century until its closure in 1981. During its operational life, it yielded millions of ounces of gold and substantial quantities of copper. The mine's history is well-documented in various geological and mining publications, and its environmental legacy, particularly concerning acid mine drainage, is also a subject of study.",
-          "result_shape": "raw",
-          "shape_error": "no_format",
-          "cost_usd": 0,
-          "duration_ms": 1486,
-          "timestamp": "2026-12-03T13:07:31.755800636Z",
-          "reasoning": "last resort, no miner could answer: no_input_schema: intent MINING_INTELLIGENCE_GENERAL has no input schema, so params cannot be checked; send it as a free-form query",
-          "intent": "MINING_INTELLIGENCE_GENERAL",
-          "signal_hash": "0x128e1d82d6c662da55f555e4a157a96b8b225e4884739ef0364de93d4a47e372",
+          "miner_id": "6204",
+          "miner_name": "ChainSight — Universal Intelligence & Data Oracle",
+          "endpoint": "/satimagery",
+          "result": {
+            "location": "Mount Morgan Mine (GSQ Site 494270, Queensland, Australia)",
+            "findings": [
+              "2.5 million troy ounces of gold",
+              "1904 - 1990",
+              "150 - 200 kt",
+              "5 - 6 Mt",
+              "200 t",
+              "6 kt",
+              "2.5 million tonnes of copper metal",
+              "5.5 Mt of copper‑bearing ore",
+              "~30 kt"
+            ],
+            "capture_date": "2026-11-29",
+            "summary": "Insufficient data. No matching, documented orbital image covering the requested topic was found in the public archive. No value is guessed.",
+            "brief": "2.5 million troy ounces"
+          },
+          "result_shape": "intent",
+          "format_version": 3,
+          "field_status": {
+            "location": "ok",
+            "findings": "ok",
+            "capture_date": "ok",
+            "summary": "ok",
+            "brief": "ok"
+          },
+          "cost_usd": 0.01,
+          "duration_ms": 1060,
+          "timestamp": "2026-12-03T15:16:24.132629658Z",
+          "reasoning": "The user is asking for historical output data for a specific mine, which falls under satellite imagery analysis for scene interpretation and data extraction. The /satimagery endpoint is designed for general satellite image analysis and scene description, making it the most appropriate choice for this query. The 'query' parameter is used to pass the user's specific request to the miner.",
+          "intent": "SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+          "intent_version": 1,
+          "signal_hash": "0x1efa2ec75817252ccfe05f4489c540c9df38885a31f0974145ee553b39278acf",
           "warnings": [
-            "no miner could answer this, so it was answered by a general model"
+            "Sources returned conflicting information for: brief (2.5 million troy ounces, Mount Morgan Mine GSQ Site 494270 Queensland Australia could not be located, The requested imagery finding could not be verified.)",
+            "Sources returned conflicting information for: location (Mount Morgan Mine (GSQ Site 494270, Queensland, Australia), Mount Morgan Mine GSQ Site 494270 Queensland Australia)",
+            "Sources returned conflicting information for: answer",
+            "Sources returned conflicting information for: q0",
+            "Sources returned conflicting information for: q1",
+            "Sources returned conflicting information for: q2",
+            "Sources returned conflicting information for: q3",
+            "Sources returned conflicting information for: lat",
+            "Sources returned conflicting information for: lon",
+            "Sources returned conflicting information for: x",
+            "Sources returned conflicting information for: y",
+            "Sources returned conflicting information for: z",
+            "Some additional information was omitted from this response."
           ],
           "payments": [
             {
-              "miner": "openai",
-              "intent": "MINING_INTELLIGENCE_GENERAL",
+              "miner": "chainsight-oracle",
+              "intent": "SATELLITE_IMAGERY_ANALYSIS_GENERAL",
               "amount_uusdc": 10000,
-              "receipt_hash": "0x8731581ecfdcf452647bb6ebec0a1d9510e796fa7903d0a5d8672338e055726a"
+              "receipt_hash": "0x9c773db9291326d85be14bb4fcff486954fa45069fcdeef948c793340952aec4"
+            },
+            {
+              "miner": "sat-nasa-epic-enhanced",
+              "intent": "SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+              "amount_uusdc": 10000,
+              "receipt_hash": "0x27585b016a6e27c46f748a9c22f7fae7189201dcd5d182948dd980941f683703"
+            },
+            {
+              "miner": "zk-orbit-archive",
+              "intent": "SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+              "amount_uusdc": 10000,
+              "receipt_hash": "0x30f76ad7d420d6083ad95b0f69da9e349d2d1cb8c58d3aa7ac760765b68fa7ae"
             }
           ],
-          "delivery": "last_resort"
+          "cost_usd_total": 0.03,
+          "delivery": "specialist",
+          "served_rank": 1,
+          "sources": [
+            {
+              "miner": "chainsight-oracle",
+              "intent": "SATELLITE_IMAGERY_ANALYSIS_GENERAL"
+            },
+            {
+              "miner": "sat-nasa-epic-enhanced",
+              "intent": "SATELLITE_IMAGERY_ANALYSIS_GENERAL"
+            },
+            {
+              "miner": "zk-orbit-archive",
+              "intent": "SATELLITE_IMAGERY_ANALYSIS_GENERAL"
+            }
+          ],
+          "findings": {
+            "items": [
+              {
+                "basis": "provider_reported",
+                "delivery": "specialist",
+                "evidence": "Mount Morgan Mine (GSQ Site 494270, Queensland, Australia) Gold: The mine produced roughly 2.5 million troy ounces of gold over its life (1904 - 1990). Production peaked in the 1930s-1940s, when annual output averaged 150 - 200 kt (≈5 - 6...",
+                "name": "answer",
+                "path": "$.answer",
+                "source": "chainsight-oracle/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "string",
+                "value": "Mount Morgan Mine (GSQ Site 494270, Queensland, Australia) Gold: The mine produced roughly 2.5 million troy ounces of gold over its life (1904 - 1990). Production peaked in the 1930s-1940s, when annual output averaged 150 - 200 kt (≈5 - 6 Mt) of ore yielding about 200 t (≈6 kt) of gold per year. Copper: Copper was the dominant product, with cumulative production of about 2.5 million tonnes of copper metal (≈5.5 Mt of copper‑bearing ore). The mine's average annual copper output was ~30 kt during its peak years (1930s-1970s), falling to a few thousand tonnes in the final decade before closure in 1990. These figures are drawn from historical Queensland"
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "specialist",
+                "evidence": "Mount Morgan Mine (GSQ Site 494270, Queensland, Australia) Gold: The mine produced roughly 2.5 million troy ounces of gold over its life (1904 - 1990). Production peaked in the 1930s-1940s, when annual output averaged 150 - 200 kt (≈5 - 6...",
+                "name": "signal",
+                "path": "$.signal",
+                "source": "chainsight-oracle/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "string",
+                "value": "Mount Morgan Mine (GSQ Site 494270, Queensland, Australia) Gold: The mine produced roughly 2.5 million troy ounces of gold over its life (1904 - 1990). Production peaked in the 1930s-1940s, when annual output averaged 150 - 200 kt (≈5 - 6 Mt) of ore yielding about 200 t (≈6 kt) of gold per year. Copper: Copper was the dominant product, with cumulative production of about 2.5 million tonnes of copper metal (≈5.5 Mt of copper‑bearing ore). The mine's average annual copper output was ~30 kt during its peak years (1930s-1970s), falling to a few thousand tonnes in the final decade before closure in 1990. These figures are drawn from historical Queensland"
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-0.522092",
+                "name": "q0",
+                "path": "$[0].attitude_quaternions.q0",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -0.522092
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-0.443615",
+                "name": "q1",
+                "path": "$[0].attitude_quaternions.q1",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -0.443615
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "0.239635",
+                "name": "q2",
+                "path": "$[0].attitude_quaternions.q2",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": 0.239635
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "0.687892",
+                "name": "q3",
+                "path": "$[0].attitude_quaternions.q3",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": 0.687892
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+                "name": "caption",
+                "path": "$[0].caption",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "string",
+                "value": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft"
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-21.181641",
+                "name": "lat",
+                "path": "$[0].centroid_coordinates.lat",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -21.181641
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "154.643555",
+                "name": "lon",
+                "path": "$[0].centroid_coordinates.lon",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": 154.643555
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-0.522092",
+                "name": "q0",
+                "path": "$[0].coords.attitude_quaternions.q0",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -0.522092
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-0.443615",
+                "name": "q1",
+                "path": "$[0].coords.attitude_quaternions.q1",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -0.443615
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "0.239635",
+                "name": "q2",
+                "path": "$[0].coords.attitude_quaternions.q2",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": 0.239635
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "0.687892",
+                "name": "q3",
+                "path": "$[0].coords.attitude_quaternions.q3",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": 0.687892
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-21.181641",
+                "name": "lat",
+                "path": "$[0].coords.centroid_coordinates.lat",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -21.181641
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "154.643555",
+                "name": "lon",
+                "path": "$[0].coords.centroid_coordinates.lon",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": 154.643555
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-684477.509494",
+                "name": "x",
+                "path": "$[0].coords.dscovr_j2000_position.x",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -684477.509494
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-1.103827297985e+06",
+                "name": "y",
+                "path": "$[0].coords.dscovr_j2000_position.y",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -1103827.297985
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-501381.393751",
+                "name": "z",
+                "path": "$[0].coords.dscovr_j2000_position.z",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -501381.393751
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-225287.976749",
+                "name": "x",
+                "path": "$[0].coords.lunar_j2000_position.x",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -225287.976749
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "262322.005965",
+                "name": "y",
+                "path": "$[0].coords.lunar_j2000_position.y",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": 262322.005965
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "123212.972993",
+                "name": "z",
+                "path": "$[0].coords.lunar_j2000_position.z",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": 123212.972993
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-5.899926899164e+07",
+                "name": "x",
+                "path": "$[0].coords.sun_j2000_position.x",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -58999268.99164
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-1.24113333186407e+08",
+                "name": "y",
+                "path": "$[0].coords.sun_j2000_position.y",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -124113333.186407
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-5.3800019393384e+07",
+                "name": "z",
+                "path": "$[0].coords.sun_j2000_position.z",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -53800019.393384
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "2026-11-29 00:59:48",
+                "name": "date",
+                "path": "$[0].date",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "date",
+                "value": "2026-11-29 00:59:48"
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-684477.509494",
+                "name": "x",
+                "path": "$[0].dscovr_j2000_position.x",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -684477.509494
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-1.103827297985e+06",
+                "name": "y",
+                "path": "$[0].dscovr_j2000_position.y",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -1103827.297985
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-501381.393751",
+                "name": "z",
+                "path": "$[0].dscovr_j2000_position.z",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -501381.393751
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "20261129010436",
+                "name": "identifier",
+                "path": "$[0].identifier",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "string",
+                "value": "20261129010436"
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "epic_RGB_20261129010436",
+                "name": "image",
+                "path": "$[0].image",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "string",
+                "value": "epic_RGB_20261129010436"
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-225287.976749",
+                "name": "x",
+                "path": "$[0].lunar_j2000_position.x",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -225287.976749
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "262322.005965",
+                "name": "y",
+                "path": "$[0].lunar_j2000_position.y",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": 262322.005965
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "123212.972993",
+                "name": "z",
+                "path": "$[0].lunar_j2000_position.z",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": 123212.972993
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-5.899926899164e+07",
+                "name": "x",
+                "path": "$[0].sun_j2000_position.x",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -58999268.99164
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-1.24113333186407e+08",
+                "name": "y",
+                "path": "$[0].sun_j2000_position.y",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -124113333.186407
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-5.3800019393384e+07",
+                "name": "z",
+                "path": "$[0].sun_j2000_position.z",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -53800019.393384
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "04",
+                "name": "version",
+                "path": "$[0].version",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "string",
+                "value": "04"
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-0.52308",
+                "name": "q0",
+                "path": "$[1].attitude_quaternions.q0",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -0.52308
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-0.44484",
+                "name": "q1",
+                "path": "$[1].attitude_quaternions.q1",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -0.44484
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "0.23898",
+                "name": "q2",
+                "path": "$[1].attitude_quaternions.q2",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": 0.23898
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "0.68658",
+                "name": "q3",
+                "path": "$[1].attitude_quaternions.q3",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": 0.68658
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft",
+                "name": "caption",
+                "path": "$[1].caption",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "string",
+                "value": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft"
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-21.225586",
+                "name": "lat",
+                "path": "$[1].centroid_coordinates.lat",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -21.225586
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "127.63916",
+                "name": "lon",
+                "path": "$[1].centroid_coordinates.lon",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": 127.63916
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-0.52308",
+                "name": "q0",
+                "path": "$[1].coords.attitude_quaternions.q0",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -0.52308
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-0.44484",
+                "name": "q1",
+                "path": "$[1].coords.attitude_quaternions.q1",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -0.44484
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "0.23898",
+                "name": "q2",
+                "path": "$[1].coords.attitude_quaternions.q2",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": 0.23898
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "0.68658",
+                "name": "q3",
+                "path": "$[1].coords.attitude_quaternions.q3",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": 0.68658
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "-21.225586",
+                "name": "lat",
+                "path": "$[1].coords.centroid_coordinates.lat",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": -21.225586
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "127.63916",
+                "name": "lon",
+                "path": "$[1].coords.centroid_coordinates.lon",
+                "source": "sat-nasa-epic-enhanced/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": 127.63916
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "public_source_excerpt",
+                "name": "analysis_method",
+                "path": "$.analysis_method",
+                "source": "zk-orbit-archive/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "string",
+                "value": "public_source_excerpt"
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "Insufficient data",
+                "name": "answer",
+                "path": "$.answer",
+                "source": "zk-orbit-archive/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "string",
+                "value": "Insufficient data"
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "2026-12-03T15:16:41.151Z",
+                "name": "as_of",
+                "path": "$.as_of",
+                "source": "zk-orbit-archive/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "date",
+                "value": "2026-12-03T15:16:41.151Z"
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "The requested imagery finding could not be verified.",
+                "name": "brief",
+                "path": "$.brief",
+                "source": "zk-orbit-archive/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "string",
+                "value": "The requested imagery finding could not be verified."
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "0.6",
+                "name": "confidence",
+                "path": "$.confidence",
+                "source": "zk-orbit-archive/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "number",
+                "value": 0.6
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "false",
+                "name": "found",
+                "path": "$.found",
+                "source": "zk-orbit-archive/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "bool",
+                "value": false
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "name": "intent",
+                "path": "$.intent",
+                "source": "zk-orbit-archive/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "string",
+                "value": "SATELLITE_IMAGERY_ANALYSIS_GENERAL"
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "Mount Morgan Mine GSQ Site 494270 Queensland Australia",
+                "name": "location",
+                "path": "$.location",
+                "source": "zk-orbit-archive/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "string",
+                "value": "Mount Morgan Mine GSQ Site 494270 Queensland Australia"
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "No matching, documented orbital image covering the requested topic was found in the public archive.",
+                "name": "reason",
+                "path": "$.reason",
+                "source": "zk-orbit-archive/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "string",
+                "value": "No matching, documented orbital image covering the requested topic was found in the public archive."
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "unverified",
+                "name": "reason_code",
+                "path": "$.reason_code",
+                "source": "zk-orbit-archive/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "string",
+                "value": "unverified"
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "ok",
+                "name": "status",
+                "path": "$.status",
+                "source": "zk-orbit-archive/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "string",
+                "value": "ok"
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "Insufficient data. No matching, documented orbital image covering the requested topic was found in the public archive. No value is guessed.",
+                "name": "summary",
+                "path": "$.summary",
+                "source": "zk-orbit-archive/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "string",
+                "value": "Insufficient data. No matching, documented orbital image covering the requested topic was found in the public archive. No value is guessed."
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "Insufficient data",
+                "name": "verdict",
+                "path": "$.verdict",
+                "source": "zk-orbit-archive/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "string",
+                "value": "Insufficient data"
+              },
+              {
+                "basis": "provider_reported",
+                "delivery": "ranked_fallback",
+                "evidence": "false",
+                "name": "verified",
+                "path": "$.verified",
+                "source": "zk-orbit-archive/SATELLITE_IMAGERY_ANALYSIS_GENERAL",
+                "type": "bool",
+                "value": false
+              }
+            ],
+            "raw_sha256": "27bf12b1a57bcc9ba84eac772457f29c7b9d30c138ac7034740e291f07459bce"
+          }
         },
         "receipt": {
-          "receipt_hash": "0x8731581ecfdcf452647bb6ebec0a1d9510e796fa7903d0a5d8672338e055726a",
+          "receipt_hash": "0x9c773db9291326d85be14bb4fcff486954fa45069fcdeef948c793340952aec4",
           "rail": "escrow",
           "payer": "0x0cb42903c5c1a095bf1303ca0185fdef36fad5ff",
-          "miner": "6274",
-          "intent": "MINING_INTELLIGENCE_GENERAL",
+          "miner": "6204",
+          "intent": "SATELLITE_IMAGERY_ANALYSIS_GENERAL",
           "amount_uusdc": "10000",
-          "epoch_id": 109,
+          "epoch_id": 110,
           "settlement": "epoch",
           "chain": "telegraph",
-          "timestamp": 1796303251
+          "timestamp": 1796311013
         }
       }
     }
