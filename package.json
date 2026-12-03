@@ -1,0 +1,13 @@
+{
+  "name": "praman-gold-rush-explorer",
+  "version": "1.0.0",
+  "description": "Gold Rush Sovereign Explorer: Independent Queensland GSQ / Global Mining Dossier Verifier, 651B WASM Multi-Miner Arbitrator & Live Telegraph Escrow Receipts",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/gold-rush.test.mjs",
+    "start": "node api/index.mjs"
+  },
+  "dependencies": {},
+  "license": "MIT",
+  "author": "VishAlgoDev"
+}

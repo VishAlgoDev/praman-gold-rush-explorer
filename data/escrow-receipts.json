@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "network": "telegraph-anjoman-escrow",
+  "receipts": [
+    {
+      "intent": "MINING_INTELLIGENCE_GENERAL",
+      "query": "Verify historical geological survey records and gold yield for Mount Morgan Mine (GSQ Site 494270, Queensland, Australia).",
+      "httpStatus": 200,
+      "ok": true,
+      "durationMs": 9098,
+      "recordedAt": "2026-12-03T13:07:31.455Z",
+      "receipt": {
+        "result": {
+          "miner_id": "6274",
+          "miner_name": "Telegraph general model",
+          "endpoint": "/chat",
+          "result": "I do not have access to live or historical geological survey records from the Geological Survey of Queensland (GSQ) or specific gold yield data for the Mount Morgan Mine (GSQ Site 494270). This type of detailed historical data is typically held by government geological surveys and mining companies and is not publicly available through general knowledge bases.\n\nHowever, based on publicly available information, the Mount Morgan Mine in Queensland, Australia, was historically a very significant producer of gold and copper. It operated for over a century, from the late 19th century until its closure in 1981. During its operational life, it yielded millions of ounces of gold and substantial quantities of copper. The mine's history is well-documented in various geological and mining publications, and its environmental legacy, particularly concerning acid mine drainage, is also a subject of study.",
+          "result_shape": "raw",
+          "shape_error": "no_format",
+          "cost_usd": 0,
+          "duration_ms": 1486,
+          "timestamp": "2026-12-03T13:07:31.755800636Z",
+          "reasoning": "last resort, no miner could answer: no_input_schema: intent MINING_INTELLIGENCE_GENERAL has no input schema, so params cannot be checked; send it as a free-form query",
+          "intent": "MINING_INTELLIGENCE_GENERAL",
+          "signal_hash": "0x128e1d82d6c662da55f555e4a157a96b8b225e4884739ef0364de93d4a47e372",
+          "warnings": [
+            "no miner could answer this, so it was answered by a general model"
+          ],
+          "payments": [
+            {
+              "miner": "openai",
+              "intent": "MINING_INTELLIGENCE_GENERAL",
+              "amount_uusdc": 10000,
+              "receipt_hash": "0x8731581ecfdcf452647bb6ebec0a1d9510e796fa7903d0a5d8672338e055726a"
+            }
+          ],
+          "delivery": "last_resort"
+        },
+        "receipt": {
+          "receipt_hash": "0x8731581ecfdcf452647bb6ebec0a1d9510e796fa7903d0a5d8672338e055726a",
+          "rail": "escrow",
+          "payer": "0x0cb42903c5c1a095bf1303ca0185fdef36fad5ff",
+          "miner": "6274",
+          "intent": "MINING_INTELLIGENCE_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 109,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1796303251
+        }
+      }
+    }
+  ]
+}

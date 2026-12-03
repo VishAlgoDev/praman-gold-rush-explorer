@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Praman Gold Rush Sovereign Explorer | Geological Dossier &amp; Multi-Miner Arbitrator</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080c14;
+      --surface: #0f172a;
+      --surface-2: #16223b;
+      --border: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --ok: #34d399;
+      --warn: #fbbf24;
+      --info: #38bdf8;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .tabular { font-variant-numeric: tabular-nums; }
+    .wrap { max-width: 72rem; margin: 0 auto; padding: 1.25rem; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.92);
+      padding: 1rem 1.25rem;
+    }
+    .header-inner {
+      max-width: 72rem;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .brand { display: flex; flex-direction: column; gap: 0.15rem; }
+    .brand h1 { font-size: 1.15rem; margin: 0; font-weight: 700; }
+    .brand p { margin: 0; font-size: 0.85rem; color: var(--muted); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+    form.search-row { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: flex-end; }
+    .field { display: flex; flex-direction: column; gap: 0.35rem; flex: 1; min-width: 16rem; }
+    label { font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+    input[type="search"] {
+      font: inherit;
+      font-size: max(1rem, 1em);
+      min-height: 48px;
+      padding: 0.65rem 0.85rem;
+      border-radius: 8px;
+      border: 1px solid #334155;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.85rem; }
+    button, .btn-link {
+      font: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      min-height: 44px;
+      padding: 0.5rem 0.9rem;
+      border-radius: 8px;
+      border: 1px solid #334155;
+      background: var(--surface-2);
+      color: var(--text);
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .verdict-banner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .pill {
+      display: inline-block;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      border: 1px solid currentColor;
+    }
+    .pill.ok { color: var(--ok); }
+    .pill.info { color: var(--info); }
+    .pill.warn { color: var(--warn); }
+    .kv-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+      gap: 0.85rem;
+      margin: 1rem 0;
+    }
+    .kv-box { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 0.75rem; }
+    .kv-box dt { font-size: 0.75rem; text-transform: uppercase; color: var(--muted); }
+    .kv-box dd { margin: 0.25rem 0 0; font-weight: 600; overflow-wrap: anywhere; }
+    .table-wrapper { overflow: auto; max-width: 100%; margin-top: 1rem; border: 1px solid var(--border); border-radius: 8px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    caption { text-align: left; font-weight: 700; padding: 0.75rem; }
+    thead th { background: var(--surface-2); text-align: left; padding: 0.65rem 0.75rem; border-bottom: 1px solid var(--border); }
+    tbody th, tbody td { padding: 0.65rem 0.75rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+    a { color: #60a5fa; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>Praman Gold Rush Sovereign Explorer</h1>
+        <p>Queensland GSQ / Global Mining Dossier Verification, 651B WASM Multi-Miner Arbitrator &amp; Telegraph Escrow</p>
+      </div>
+      <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+        <a class="btn-link" href="/api/health">API Health</a>
+        <a class="btn-link" href="/api/telegraph-receipts">Escrow Receipts</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <form class="search-row" id="gr-form">
+        <div class="field">
+          <label for="gr-query">Mine Name or GSQ Site Number</label>
+          <input id="gr-query" type="search" value="494270" placeholder="e.g. 494270, 43836, Mount Morgan Mine, Kalgoorlie Super Pit" required />
+        </div>
+        <button type="submit" class="primary" id="gr-submit">Verify Mine Dossier</button>
+      </form>
+      <div class="btn-row">
+        <button type="button" data-preset="494270">Mount Morgan (#494270)</button>
+        <button type="button" data-preset="43836">Tyrconnel Mine (#43836)</button>
+        <button type="button" data-preset="Charters Towers Brilliant Lode">Charters Towers</button>
+        <button type="button" data-preset="Kalgoorlie Super Pit">Kalgoorlie Super Pit</button>
+        <button type="button" data-preset="NONEXISTENT_SITE_999999">Fail-Closed Test</button>
+      </div>
+    </section>
+
+    <section class="card" id="gr-result" aria-live="polite">
+      <p>Initializing independent verification...</p>
+    </section>
+
+    <section class="card">
+      <h2 style="margin-top:0;font-size:1.05rem">Australian ASIC / GLEIF Entity Screening</h2>
+      <form class="search-row" id="gr-au-form">
+        <div class="field">
+          <label for="gr-au-query">Australian Mining Entity Name</label>
+          <input id="gr-au-query" type="search" value="JUBILEE METALS LIMITED" required />
+        </div>
+        <button type="submit" id="gr-au-submit">Check AU LEI Registry</button>
+      </form>
+      <div id="gr-au-result" style="margin-top:1rem"></div>
+    </section>
+  </main>
+
+  <script>
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const form = document.getElementById('gr-form');
+    const input = document.getElementById('gr-query');
+    const out = document.getElementById('gr-result');
+
+    async function runAudit(q) {
+      out.innerHTML = `<p>Auditing <strong>${esc(q)}</strong> via WASM Multi-Miner Arbiter...</p>`;
+      const [dRes, aRes] = await Promise.all([
+        fetch('/api/verify/mine-dossier?siteNo=' + encodeURIComponent(q)),
+        fetch('/api/gold-rush/aggregate?site=' + encodeURIComponent(q) + '&includeControl=1')
+      ]);
+      const d = await dRes.json();
+      const agg = await aRes.json();
+      const pill = d.verified ? 'ok' : (d.ok ? 'info' : 'warn');
+      const cites = Array.isArray(d.citations) ? d.citations : [];
+      const candidates = Array.isArray(agg.candidates) ? agg.candidates : [];
+      out.innerHTML = `
+        <div class="verdict-banner">
+          <div>
+            <strong>${esc(d.siteName)}</strong>
+            <div class="mono" style="font-size:0.85rem;color:var(--muted)">${esc(d.goldfield)} · ${esc(d.jurisdiction)}</div>
+          </div>
+          <span class="pill ${pill}">${esc(d.auditStatus || d.verdict)}</span>
+        </div>
+        <p>${esc(d.summary)}</p>
+        <dl class="kv-grid">
+          <div class="kv-box"><dt>Site / Tenure</dt><dd class="mono">${esc(d.siteNo)} · ${esc(d.tenure)}</dd></div>
+          <div class="kv-box"><dt>WASM Score</dt><dd class="mono tabular">${Number(d.audit?.wasmScoreBps || 0).toLocaleString()} bps</dd></div>
+          <div class="kv-box"><dt>Confidence</dt><dd class="mono tabular">${(Number(d.confidence || 0) * 100).toFixed(0)}%</dd></div>
+          <div class="kv-box"><dt>Attestation Seal</dt><dd class="mono" style="font-size:0.78rem">${esc(d.attestation?.seal)}</dd></div>
+        </dl>
+        ${cites.length ? `<div class="table-wrapper"><table><caption>Survey Citations (${cites.length})</caption><thead><tr><th>Source</th><th>Title</th></tr></thead><tbody>${cites.map(c => `<tr><td>${esc(c.source)}</td><td>${esc(c.title)}</td></tr>`).join('')}</tbody></table></div>` : ''}
+        ${candidates.length ? `<div class="table-wrapper"><table><caption>Multi-Miner Arbitration</caption><thead><tr><th>Miner</th><th>Summary</th></tr></thead><tbody>${candidates.map(c => `<tr><td class="mono">${esc(c.minerId)}</td><td>${esc(String(c.content || '').slice(0, 220))}</td></tr>`).join('')}</tbody></table></div>` : ''}
+      `;
+    }
+
+    form.addEventListener('submit', e => { e.preventDefault(); runAudit(input.value); });
+    document.querySelectorAll('[data-preset]').forEach(b => b.addEventListener('click', () => { input.value = b.dataset.preset; runAudit(input.value); }));
+    runAudit('494270');
+
+    const auOut = document.getElementById('gr-au-result');
+    async function runAu(q) {
+      const r = await fetch('/api/miner/corporate-registry?company=' + encodeURIComponent(q));
+      const c = await r.json();
+      auOut.innerHTML = `<div class="verdict-banner"><strong>${esc(c.legal_name || q)}</strong><span class="pill ${c.found ? 'ok' : 'warn'}">${esc(c.verdict)}</span></div><p>${esc(c.summary)}</p>`;
+    }
+    document.getElementById('gr-au-form').addEventListener('submit', e => { e.preventDefault(); runAu(document.getElementById('gr-au-query').value); });
+    runAu('JUBILEE METALS LIMITED');
+  </script>
+</body>
+</html>
